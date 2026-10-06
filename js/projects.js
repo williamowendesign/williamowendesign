@@ -1,113 +1,47 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const wrapper = document.querySelector('.wheel-track-wrapper');
-  const track   = document.querySelector('.wheel-track');
   const panel   = document.querySelector('.project-panel');
-  const dotsContainer = document.querySelector('.wheel-dots');
   const cards   = document.querySelectorAll('.project-card');
-  const prevBtn = document.getElementById('wheel-prev');
-  const nextBtn = document.getElementById('wheel-next');
+  if (!panel || !cards.length) return;
 
-  if (!track || !cards.length) return;
+  let activeCard = null;
+  let activeSlideshow = null;
 
-  let currentIndex = 0;
-  const cardWidth  = 260 + 24; // card width + gap
-  let hoverTimeout = null;
-  let activeCard   = null;
-
-  // ── DOTS ──
-  cards.forEach((_, i) => {
-    const dot = document.createElement('div');
-    dot.className = 'wheel-dot' + (i === 0 ? ' active' : '');
-    dot.addEventListener('click', () => goTo(i));
-    dotsContainer.appendChild(dot);
+  // ── OPEN PANEL ON CLICK ──
+  cards.forEach(card => {
+    card.addEventListener('click', () => openPanel(card));
   });
 
-  function updateDots() {
-    document.querySelectorAll('.wheel-dot').forEach((d, i) =>
-      d.classList.toggle('active', i === currentIndex));
+  function openPanel(card) {
+    if (activeCard === card) return;
+    activeCard = card;
+
+    cards.forEach(c => c.classList.toggle('active', c === card));
+    populatePanel(card);
+
+    panel.classList.add('visible');
+    panel.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('panel-open');
   }
 
-  function goTo(index) {
-    currentIndex = Math.max(0, Math.min(index, cards.length - 1));
-    track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
-    updateDots();
-  }
-
-  prevBtn?.addEventListener('click', () => goTo(currentIndex - 1));
-  nextBtn?.addEventListener('click', () => goTo(currentIndex + 1));
-
-  // ── HORIZONTAL TRACKPAD SWIPE ONLY ──
-  // Only fires on genuine left/right scroll (deltaX).
-  // Vertical scroll (deltaY) is ignored so the page scrolls normally.
-  let wheelCooldown = false;
-
-  wrapper.addEventListener('wheel', e => {
-    if (Math.abs(e.deltaX) < 5) return; // ignore vertical-only scroll
-    e.preventDefault();                  // block page scroll only when swiping horizontally
-    if (wheelCooldown) return;
-
-    wheelCooldown = true;
-    goTo(e.deltaX > 0 ? currentIndex + 1 : currentIndex - 1);
-    setTimeout(() => { wheelCooldown = false; }, 380);
-  }, { passive: false });
-
-  // ── DRAG TO SCROLL ──
-  let startX    = 0;
-  let isDragging = false;
-
-  track.addEventListener('mousedown', e => {
-    isDragging = true;
-    startX = e.clientX;
-  });
-
-  document.addEventListener('mouseup', e => {
-    if (!isDragging) return;
-    const delta = e.clientX - startX;
-    if (Math.abs(delta) > 40) goTo(delta < 0 ? currentIndex + 1 : currentIndex - 1);
-    isDragging = false;
-  });
-
-  // ── TOUCH SWIPE ──
-  let touchStartX = 0;
-  track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; });
-  track.addEventListener('touchend',   e => {
-    const delta = e.changedTouches[0].clientX - touchStartX;
-    if (Math.abs(delta) > 40) goTo(delta < 0 ? currentIndex + 1 : currentIndex - 1);
-  });
-
-  // ── HOVER TO EXPAND ──
-  cards.forEach((card, i) => {
-    card.addEventListener('mouseenter', () => {
-      clearTimeout(hoverTimeout);
-      hoverTimeout = setTimeout(() => {
-        if (activeCard === card) return;
-        activeCard = card;
-
-        cards.forEach(c => c.classList.remove('active'));
-        card.classList.add('active');
-        populatePanel(card);
-        panel.classList.add('visible');
-      }, 180);
-    });
-
-    card.addEventListener('mouseleave', () => {
-      clearTimeout(hoverTimeout);
-    });
-
-    card.addEventListener('click', () => {
-      if (panel.classList.contains('visible')) {
-        setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
-      }
-    });
-  });
-
-  // close button
-  document.querySelector('.panel-close')?.addEventListener('click', () => {
-    const vid = panel.querySelector('video');
-    if (vid) vid.pause();
+  function closePanel() {
+    if (activeSlideshow) { activeSlideshow.stop(); activeSlideshow = null; }
+    panel.querySelectorAll('video').forEach(v => v.pause());
     panel.classList.remove('visible');
+    panel.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('panel-open');
     cards.forEach(c => c.classList.remove('active'));
     activeCard = null;
+  }
+
+  // close button
+  panel.querySelector('.panel-close')?.addEventListener('click', closePanel);
+
+  // backdrop click to close (any click on the panel's background, not its inner content)
+  panel.querySelector('.panel-backdrop')?.addEventListener('click', closePanel);
+
+  // ESC key to close
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && panel.classList.contains('visible')) closePanel();
   });
 
   // ── POPULATE PANEL ──
@@ -124,10 +58,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const mediaEl = document.querySelector('.panel-media');
     mediaEl.innerHTML = '';
+    if (activeSlideshow) { activeSlideshow.stop(); activeSlideshow = null; }
+    mediaEl.classList.remove('slideshow');
 
-    if (data.video) {
+    // data-video may be a single path, or comma-separated list of paths for a montage.
+    const videoList = (data.video || '').split(',').map(s => s.trim()).filter(Boolean);
+
+    if (videoList.length > 1) {
+      mediaEl.classList.add('slideshow');
+      videoList.forEach(src => {
+        const v = document.createElement('video');
+        v.src = src;
+        v.muted = true;
+        v.playsInline = true;
+        v.loop = false;
+        mediaEl.appendChild(v);
+      });
+      if (window.initSlideshow) {
+        activeSlideshow = window.initSlideshow(mediaEl, { maxVideoMs: Infinity, imageMs: 3500 });
+      }
+    } else if (videoList.length === 1) {
       const v = document.createElement('video');
-      v.src = data.video;
+      v.src = videoList[0];
       v.controls = true;
       v.autoplay = true;
       v.muted = true;

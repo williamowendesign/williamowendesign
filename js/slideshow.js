@@ -1,15 +1,27 @@
-// Thumbnail slideshow for project cards.
-// Any .project-card-thumb with class "slideshow" cycles its children.
-// Videos play for their natural duration (up to 5s); images show for 3s each.
+// Reusable slideshow: cycles a container's children with cross-fade.
+// Videos play their natural duration (capped at the maxVideoMs option, default 5s for thumbs);
+// images show for the imageMs option (default 3s).
 
-document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('.project-card-thumb.slideshow').forEach(thumb => {
-    const slides = Array.from(thumb.children);
-    if (slides.length < 2) return;
+(function () {
+  function initSlideshow(container, opts = {}) {
+    const slides = Array.from(container.children);
+    if (slides.length < 2) {
+      // ensure a single slide still displays normally
+      if (slides[0]) {
+        slides[0].style.width = '100%';
+        slides[0].style.height = '100%';
+        slides[0].style.objectFit = 'cover';
+      }
+      return;
+    }
+
+    const maxVideoMs = opts.maxVideoMs ?? 5000;
+    const imageMs    = opts.imageMs    ?? 3000;
+
+    container.style.position = 'relative';
 
     let current = 0;
 
-    // stack all slides, show first
     slides.forEach((s, i) => {
       s.style.position   = 'absolute';
       s.style.inset      = '0';
@@ -19,24 +31,27 @@ document.addEventListener('DOMContentLoaded', () => {
       s.style.opacity    = i === 0 ? '1' : '0';
       s.style.transition = 'opacity 0.6s ease';
     });
-    thumb.style.position = 'relative';
 
     function getDuration(slide) {
       if (slide.tagName === 'VIDEO') {
-        // wait for metadata, cap at 5s
         return new Promise(resolve => {
-          const finish = () => resolve(Math.min(slide.duration || 5, 5) * 1000);
+          const finish = () => {
+            // Prefer the clip's own length; fall back to 10s if metadata is missing.
+            const dur = slide.duration > 0 ? slide.duration * 1000 : 10000;
+            resolve(Math.min(dur, maxVideoMs));
+          };
           if (slide.readyState >= 1) finish();
           else slide.addEventListener('loadedmetadata', finish, { once: true });
         });
       }
-      return Promise.resolve(3000); // photos: 3s
+      return Promise.resolve(imageMs);
     }
 
+    let stopped = false;
     async function advance() {
+      if (stopped) return;
       const next = (current + 1) % slides.length;
 
-      // pre-start next video so it's ready
       if (slides[next].tagName === 'VIDEO') {
         slides[next].currentTime = 0;
         slides[next].play().catch(() => {});
@@ -44,8 +59,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const holdMs = await getDuration(slides[current]);
       await new Promise(r => setTimeout(r, holdMs));
+      if (stopped) return;
 
-      // cross-fade
       slides[next].style.opacity = '1';
       slides[current].style.opacity = '0';
       current = next;
@@ -53,11 +68,21 @@ document.addEventListener('DOMContentLoaded', () => {
       advance();
     }
 
-    // kick off first video if applicable
     if (slides[0].tagName === 'VIDEO') {
       slides[0].play().catch(() => {});
     }
 
     advance();
+
+    // return a stop handle so callers can tear it down (used when panel closes)
+    return { stop() { stopped = true; slides.forEach(s => { if (s.tagName === 'VIDEO') s.pause(); }); } };
+  }
+
+  // Expose for other scripts
+  window.initSlideshow = initSlideshow;
+
+  // Auto-init thumbnails on page load
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.project-card-thumb.slideshow').forEach(thumb => initSlideshow(thumb));
   });
-});
+})();

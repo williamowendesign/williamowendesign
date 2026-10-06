@@ -46,13 +46,12 @@
     <header class="projects-header">
       <span class="section-label">// 01 — Archive</span>
       <h1 class="glitch" data-text="Projects">Projects</h1>
-      <p>Hover any project to expand. Scroll left/right or drag to browse.</p>
+      <p>Click any project to expand.</p>
     </header>
 
-    <!-- WHEEL -->
-    <section class="wheel-section">
-      <div class="wheel-track-wrapper">
-        <div class="wheel-track">
+    <!-- GRID -->
+    <section class="grid-section">
+      <div class="projects-grid">
 
           <!--
             ═══════════════════════════════════════════════════════════════════
@@ -70,6 +69,7 @@
             data-description A paragraph about the project
             data-credits     HTML string for the credits block (use <br> for line breaks)
             data-video       Path to a video file, e.g. assets/videos/project1.mp4
+                             (comma-separate multiple paths for a montage)
             data-image       Path to a thumbnail image, e.g. assets/images/project1.jpg
                              (data-video takes priority over data-image)
 
@@ -78,6 +78,95 @@
             div with an <img> or <video> tag pointing to your file.
             ═══════════════════════════════════════════════════════════════════
           -->
+
+          <div class="project-card"
+            data-title="The Search For What I Left"
+            data-type="Theatre"
+            data-year="2026"
+            data-role="Video Integration"
+            data-venue="The Tank"
+            data-description="Generative textures and prerecorded video projected to create a simulated environment in the world of the play. Content projected onto strips of semi transparent fabric hung in the space. Actors could appear either in front of or behind fabric panels, creating a ghostly effect. Content mapped to the specific contours of the fabric to avoid overspill."
+            data-credits="<strong>Media Design:</strong> William Owen &amp; Crystal Zhao<br><strong>Direction:</strong> Ahreumbi Rew"
+            data-video="assets/videos/search-for-what-i-left/clip1.mp4,assets/videos/search-for-what-i-left/clip2.mp4,assets/videos/search-for-what-i-left/clip3.mp4">
+            <div class="project-card-thumb">
+              <img src="assets/images/search-for-what-i-left/thumbnail.jpg" alt="The Search For What I Left" />
+            </div>
+            <span class="project-card-index">01</span>
+            <div class="project-card-body">
+              <div class="project-card-title">The Search For What I Left</div>
+              <div class="project-card-meta">
+                <span class="project-card-type">Theatre</span>
+                <span class="project-card-year">2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card"
+            data-title="Swinewomb (2026)"
+            data-type="Theatre"
+            data-year="2026"
+            data-role="Production Manager"
+            data-venue="The West End Theatre"
+            data-description="Full production management and projection design for a gothic horror play in a disused church. A projection on the domed ceiling of the space displayed a live lidar capture of an actor&rsquo;s performance; microphone distortion effects on live vocals let them speak to the audience from above in a menacing manner. CRT television integration in the set allowed for jumpscares and eerie content to be displayed within the world of the play."
+            data-credits="<strong>Media Design:</strong> William Owen<br><strong>Direction:</strong> Reese Villella"
+            data-video="assets/videos/swinewomb-2026/clip1.mp4,assets/videos/swinewomb-2026/clip2.mp4">
+            <div class="project-card-thumb">
+              <img src="assets/images/swinewomb-2026/thumbnail.jpg" alt="Swinewomb (2026)" />
+            </div>
+            <span class="project-card-index">02</span>
+            <div class="project-card-body">
+              <div class="project-card-title">Swinewomb (2026)</div>
+              <div class="project-card-meta">
+                <span class="project-card-type">Theatre</span>
+                <span class="project-card-year">2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card"
+            data-title="Greater Than or Equal To (Show)"
+            data-type="Theatre"
+            data-year="2026"
+            data-role="Technical Director"
+            data-venue="Target Margin Theatre"
+            data-description="Seven projectors running immersive visuals in a large warehouse space. Content split across displays with a mixture of synced and independent videos. Three live cameras (2 wireless, 1 wired) integrated into video content. Four independent channels of audio. Everything tested, cabled, and hung in under 6 hours."
+            data-credits="<strong>Media Design:</strong> Mira Aiko, Lily Barron, Angelina Noelle<br><strong>Direction:</strong> Clara McKenzie &amp; Topaz Gao"
+            data-video="assets/videos/gt-show/clip1.mp4,assets/videos/gt-show/clip2.mp4">
+            <div class="project-card-thumb">
+              <img src="assets/images/gt-show/thumbnail.jpg" alt="Greater Than or Equal To (Show)" />
+            </div>
+            <span class="project-card-index">03</span>
+            <div class="project-card-body">
+              <div class="project-card-title">Greater Than or Equal To (Show)</div>
+              <div class="project-card-meta">
+                <span class="project-card-type">Theatre</span>
+                <span class="project-card-year">2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card"
+            data-title="Greater Than or Equal To (Fundraiser)"
+            data-type="Event"
+            data-year="2026"
+            data-role="Video Integration"
+            data-venue="The Makers&rsquo; Space"
+            data-description="Floor to ceiling projections for three different DJs over a four hour event. Content and loops designed to reflect themes of the event. Corresponding custom graphics for each DJ&rsquo;s set. Visuals synced with tempo to give the impression of audioreactivity. Setup time of 25 minutes."
+            data-credits="<strong>Media Design:</strong> William Owen<br><strong>Direction:</strong> Clara McKenzie &amp; Topaz Gao"
+            data-video="assets/videos/gt-fundraiser/clip1.mp4,assets/videos/gt-fundraiser/clip2.mp4,assets/videos/gt-fundraiser/clip3.mp4">
+            <div class="project-card-thumb">
+              <img src="assets/images/gt-fundraiser/thumbnail.jpg" alt="Greater Than or Equal To (Fundraiser)" />
+            </div>
+            <span class="project-card-index">04</span>
+            <div class="project-card-body">
+              <div class="project-card-title">Greater Than or Equal To (Fundraiser)</div>
+              <div class="project-card-meta">
+                <span class="project-card-type">Event</span>
+                <span class="project-card-year">2026</span>
+              </div>
+            </div>
+          </div>
+
 
           <div class="project-card"
             data-title="Get F*cked"
@@ -91,7 +180,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/get-fucked/thumbnail.jpg" alt="Get F*cked" />
             </div>
-            <span class="project-card-index">01</span>
+            <span class="project-card-index">05</span>
             <div class="project-card-body">
               <div class="project-card-title">Get F*cked</div>
               <div class="project-card-meta">
@@ -113,7 +202,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/undying-weather/thumbnail.jpg" alt="Undying Weather" />
             </div>
-            <span class="project-card-index">02</span>
+            <span class="project-card-index">06</span>
             <div class="project-card-body">
               <div class="project-card-title">Undying Weather</div>
               <div class="project-card-meta">
@@ -124,7 +213,7 @@
           </div>
 
           <div class="project-card"
-            data-title="Fantasia"
+            data-title="Fantasia II"
             data-type="Theatre"
             data-year="2026"
             data-role="Live Video Integration"
@@ -135,9 +224,9 @@
             <div class="project-card-thumb">
               <img src="assets/images/fantasia/thumbnail.jpg" alt="Fantasia" />
             </div>
-            <span class="project-card-index">03</span>
+            <span class="project-card-index">07</span>
             <div class="project-card-body">
-              <div class="project-card-title">Fantasia</div>
+              <div class="project-card-title">Fantasia II</div>
               <div class="project-card-meta">
                 <span class="project-card-type">Theatre</span>
                 <span class="project-card-year">2026</span>
@@ -157,7 +246,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/noa-digital-signage/thumbnail.jpg" alt="noa Digital Signage" />
             </div>
-            <span class="project-card-index">04</span>
+            <span class="project-card-index">08</span>
             <div class="project-card-body">
               <div class="project-card-title">noa Digital Signage</div>
               <div class="project-card-meta">
@@ -179,7 +268,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/sexiest-man-alive/thumbnail.jpg" alt="The Sexiest Man Alive" />
             </div>
-            <span class="project-card-index">05</span>
+            <span class="project-card-index">09</span>
             <div class="project-card-body">
               <div class="project-card-title">The Sexiest Man Alive</div>
               <div class="project-card-meta">
@@ -201,7 +290,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/get-fundraised/thumbnail.jpg" alt="Get Fundraised" />
             </div>
-            <span class="project-card-index">06</span>
+            <span class="project-card-index">10</span>
             <div class="project-card-body">
               <div class="project-card-title">Get Fundraised</div>
               <div class="project-card-meta">
@@ -223,7 +312,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/losers/thumbnail.jpg" alt="LOSERS" />
             </div>
-            <span class="project-card-index">07</span>
+            <span class="project-card-index">11</span>
             <div class="project-card-body">
               <div class="project-card-title">LOSERS</div>
               <div class="project-card-meta">
@@ -234,7 +323,7 @@
           </div>
 
           <div class="project-card"
-            data-title="Swinewomb"
+            data-title="Swinewomb (2025)"
             data-type="Theatre"
             data-year="2025"
             data-role="Video Integration"
@@ -243,11 +332,11 @@
             data-credits="<strong>Media Design:</strong> William Owen<br><strong>Direction:</strong> Reese Villella &amp; Jacksyn Ivy Jayne"
             data-video="assets/videos/swinewomb/video.mp4">
             <div class="project-card-thumb">
-              <img src="assets/images/swinewomb/thumbnail.jpg" alt="Swinewomb" />
+              <img src="assets/images/swinewomb/thumbnail.jpg" alt="Swinewomb (2025)" />
             </div>
-            <span class="project-card-index">08</span>
+            <span class="project-card-index">12</span>
             <div class="project-card-body">
-              <div class="project-card-title">Swinewomb</div>
+              <div class="project-card-title">Swinewomb (2025)</div>
               <div class="project-card-meta">
                 <span class="project-card-type">Theatre</span>
                 <span class="project-card-year">2025</span>
@@ -267,7 +356,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/moonstone-orchard/thumbnail.jpg" alt="Moonstone Orchard" />
             </div>
-            <span class="project-card-index">09</span>
+            <span class="project-card-index">13</span>
             <div class="project-card-body">
               <div class="project-card-title">Moonstone Orchard</div>
               <div class="project-card-meta">
@@ -288,7 +377,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/halloween-blvd/thumbnail.jpg" alt="Halloween BLVD" />
             </div>
-            <span class="project-card-index">10</span>
+            <span class="project-card-index">14</span>
             <div class="project-card-body">
               <div class="project-card-title">Halloween BLVD</div>
               <div class="project-card-meta">
@@ -310,7 +399,7 @@
             <div class="project-card-thumb">
               <img src="assets/images/lost-in-the-world/thumbnail.jpg" alt="Lost in the World" />
             </div>
-            <span class="project-card-index">11</span>
+            <span class="project-card-index">15</span>
             <div class="project-card-body">
               <div class="project-card-title">Lost in the World</div>
               <div class="project-card-meta">
@@ -320,20 +409,14 @@
             </div>
           </div>
 
-        </div><!-- end .wheel-track -->
-      </div><!-- end .wheel-track-wrapper -->
-
-      <div class="wheel-controls">
-        <button class="wheel-btn" id="wheel-prev">&#8592;</button>
-        <div class="wheel-dots"></div>
-        <button class="wheel-btn" id="wheel-next">&#8594;</button>
-      </div>
+      </div><!-- end .projects-grid -->
     </section>
 
-    <!-- EXPANDED PANEL (populated by JS) -->
-    <div class="project-panel">
+    <!-- MODAL PANEL (populated by JS) -->
+    <div class="project-panel" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="panel-backdrop"></div>
       <div class="panel-inner">
-        <button class="panel-close">[ CLOSE ]</button>
+        <button class="panel-close" aria-label="Close">[ CLOSE ]</button>
 
         <div class="panel-media">
           <div class="panel-media-placeholder">▷<br>media coming soon</div>

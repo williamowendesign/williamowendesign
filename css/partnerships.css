@@ -256,3 +256,37 @@
     border-bottom: 1px solid rgba(240, 240, 240, 0.07);
   }
 }
+
+/* ── SINGLE-PARTNER LAYOUT (profile + photo gallery) ── */
+.partners-grid.single-partner {
+  grid-template-columns: minmax(340px, 1fr) 1.3fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.partners-grid.single-partner .partner-profile {
+  padding-right: 0;
+  border-right: none;
+}
+
+.partners-grid.single-partner .partner-gallery {
+  padding: 0;
+}
+
+.partner-photos-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+  margin-top: 0;
+}
+
+@media (max-width: 860px) {
+  .partners-grid.single-partner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .partners-grid.single-partner .partner-profile {
+    border-bottom: 1px solid rgba(240, 240, 240, 0.07);
+    padding-bottom: 2rem;
+  }
+}
