@@ -4,9 +4,16 @@
 
 # Source material — kept locally, not on GitHub
 Media/
+MEDIA NEW/
+INSPO/
+
+# Redesign brief, prototype and project spreadsheet export — local only
+_redesign/
 
 # Reference docs — kept locally, not deployed
 *.pdf
+# ...except the resume download on the Resume page
+!assets/William-Owen-Resume.pdf
 
 # Editor / tool state
 .claude/

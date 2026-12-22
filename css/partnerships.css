@@ -1,292 +1,40 @@
-:root {
-  --page-accent: #e040a0;
-}
+/* Partnerships: each partner's logo, write-up and photos, then the scripts they produced. */
+.partners { padding: 4vh var(--gutter) 14vh; display: grid; gap: 12vh; max-width: 1240px; }
+.partner { display: grid; grid-template-columns: minmax(160px, 260px) minmax(0, 1fr); gap: 28px clamp(28px, 5vw, 72px); align-items: start; }
+/* Logos and photos are printed in black and white; colour only while pointed at or opened. */
+.partner .logo { width: 100%; aspect-ratio: 1; object-fit: cover; filter: grayscale(1) contrast(1.25); }
+.partner h2 { margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: .9; font-weight: 900; font-stretch: 62%; text-transform: uppercase; --ws: 380px; }
+.partner h2 a { text-decoration: none; }
+.partner h2 a:hover, .partner .site:hover { color: var(--red); }
+.partner .about { display: grid; gap: 14px; max-width: 62ch; }
+.partner .about p { margin: 0; }
+.partner .role { font-size: 20px; font-weight: 800; font-stretch: 75%; }
+.partner .where { font: 400 15px/1.5 "Courier Prime", monospace; }
+.partner .site { font: 400 15px "Courier Prime", monospace; }
+.photos { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 980px; }
+.photos .ph { padding: 0; border: 0; background: var(--ink); aspect-ratio: 4 / 3; overflow: hidden; cursor: zoom-in; }
+.photos img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) brightness(var(--lift, 1)) contrast(1.15); transition: filter .2s; }
+/* --lift brightens a photo whose coloured light prints too dark in grey; set it on the img. */
+.photos .ph:hover img, .photos .ph:focus-visible img { filter: none; }
+/* The scripts they produced, as small covers on a short shelf; they open the same spread. */
+.produced { grid-column: 1 / -1; }
+.produced .row { grid-template-columns: repeat(var(--cols), minmax(0, 150px)); padding-left: 10px; }
+.produced .plank + .row { margin-top: 32px; }
+.produced .plank { margin-top: 0; }
 
-/* ── HEADER ── */
-.partnerships-header {
-  padding: 5rem 3rem 3rem;
-  border-bottom: 1px solid rgba(240, 240, 240, 0.08);
-}
+/* A simple photo viewer, in colour */
+dialog.viewer { width: 100vw; height: 100svh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgb(15 15 15 / .94); }
+dialog.viewer::backdrop { background: none; }
+dialog.viewer img { position: absolute; inset: 64px 56px; width: calc(100% - 112px); height: calc(100% - 128px); max-width: none; object-fit: contain; }
+dialog.viewer button { position: absolute; border: 0; cursor: pointer; }
+dialog.viewer .prev, dialog.viewer .next { top: 50%; translate: 0 -50%; width: 44px; height: 64px; background: rgb(0 0 0 / .55); color: #e9e8e4; font-size: 22px; }
+dialog.viewer .prev { left: 6px; } dialog.viewer .next { right: 6px; }
+dialog.viewer .close { top: 12px; right: 12px; min-height: 44px; padding: 0 16px; background: #e9e8e4; color: #0f0f0f; font: 800 16px "Archivo", sans-serif; font-stretch: 75%; }
+dialog.viewer button:hover { background: var(--red); color: var(--on-red); }
 
-.partnerships-header h1 {
-  font-family: var(--font-display);
-  font-size: clamp(3rem, 7vw, 7rem);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  line-height: 1;
-}
-
-.partnerships-header p {
-  margin-top: 1rem;
-  font-size: 0.8rem;
-  color: rgba(240, 240, 240, 0.4);
-  letter-spacing: 0.1em;
-}
-
-/* ── TWO-COLUMN GRID ── */
-.partners-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: calc(100vh - 80px - 180px);
-}
-
-.partner-col {
-  padding: 4rem 3rem;
-  position: relative;
-}
-
-.partner-col:first-child {
-  border-right: 1px solid rgba(240, 240, 240, 0.07);
-}
-
-/* corner tag */
-.partner-col::before {
-  content: attr(data-index);
-  position: absolute;
-  top: 4rem;
-  right: 3rem;
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.3em;
-  color: var(--page-accent);
-  opacity: 0.4;
-}
-
-/* ── PARTNER LOGO / IMAGE ── */
-.partner-image-wrap {
-  width: 100%;
-  aspect-ratio: 4/5;
-  background: #0d0d0d;
-  border: 1px dashed rgba(224, 64, 160, 0.2);
-  overflow: hidden;
-  margin-bottom: 2.5rem;
-  position: relative;
-}
-
-.partner-image-wrap img,
-.partner-image-wrap video {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  padding: 1.5rem;
-  display: block;
-  transition: opacity 0.3s;
-}
-
-.partner-image-wrap:hover img,
-.partner-image-wrap:hover video {
-  opacity: 0.8;
-}
-
-.partner-image-placeholder {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: rgba(224, 64, 160, 0.3);
-}
-
-.partner-image-placeholder::before {
-  content: '◈';
-  font-size: 2.5rem;
-  color: rgba(224, 64, 160, 0.2);
-}
-
-/* ── PARTNER NAME ── */
-.partner-name {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 3.5vw, 3.2rem);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--white);
-  line-height: 1;
-  margin-bottom: 0.4rem;
-}
-
-.partner-name a,
-.partner-name a:link,
-.partner-name a:visited,
-.partner-name a:active {
-  color: var(--white);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: color 0.2s, border-color 0.2s;
-}
-
-.partner-name a:hover {
-  color: var(--page-accent);
-  border-bottom-color: var(--page-accent);
-}
-
-.partner-tagline {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--page-accent);
-  opacity: 0.7;
-  margin-bottom: 1.5rem;
-}
-
-/* ── DIVIDER ── */
-.partner-divider {
-  width: 100%;
-  height: 1px;
-  background: linear-gradient(to right, var(--page-accent), transparent);
-  opacity: 0.25;
-  margin-bottom: 1.5rem;
-}
-
-/* ── DESCRIPTION ── */
-.partner-description {
-  font-size: 0.82rem;
-  line-height: 1.8;
-  color: rgba(240, 240, 240, 0.6);
-  margin-bottom: 2rem;
-}
-
-/* ── DETAILS LIST ── */
-.partner-details {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-  margin-bottom: 2rem;
-}
-
-.partner-detail-row {
-  display: flex;
-  gap: 1.5rem;
-  align-items: baseline;
-}
-
-.partner-detail-label {
-  font-family: var(--font-mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: var(--page-accent);
-  opacity: 0.65;
-  flex: 0 0 90px;
-}
-
-.partner-detail-value {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: rgba(240, 240, 240, 0.65);
-  letter-spacing: 0.05em;
-}
-
-/* ── PHOTO STRIP ── */
-.partner-photos {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
-  margin-top: 2rem;
-}
-
-.partner-photo {
-  aspect-ratio: 1;
-  background: #0d0d0d;
-  border: 1px dashed rgba(224, 64, 160, 0.15);
-  overflow: hidden;
-  position: relative;
-}
-
-.partner-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: opacity 0.25s;
-}
-
-.partner-photo:hover img {
-  opacity: 0.75;
-}
-
-.partner-photo-placeholder {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.2rem;
-  color: rgba(224, 64, 160, 0.15);
-}
-
-/* ── LINK ── */
-.partner-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  text-decoration: none;
-  color: var(--page-accent);
-  border-bottom: 1px solid rgba(224, 64, 160, 0.3);
-  padding-bottom: 2px;
-  transition: border-color 0.2s, opacity 0.2s;
-  opacity: 0.7;
-}
-
-.partner-link:hover {
-  opacity: 1;
-  border-color: var(--page-accent);
-}
-
-.partner-link::after {
-  content: '→';
-}
-
-@media (max-width: 860px) {
-  .partners-grid {
-    grid-template-columns: 1fr;
-  }
-  .partner-col:first-child {
-    border-right: none;
-    border-bottom: 1px solid rgba(240, 240, 240, 0.07);
-  }
-}
-
-/* ── SINGLE-PARTNER LAYOUT (profile + photo gallery) ── */
-.partners-grid.single-partner {
-  grid-template-columns: minmax(340px, 1fr) 1.3fr;
-  gap: 4rem;
-  align-items: start;
-}
-
-.partners-grid.single-partner .partner-profile {
-  padding-right: 0;
-  border-right: none;
-}
-
-.partners-grid.single-partner .partner-gallery {
-  padding: 0;
-}
-
-.partner-photos-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.6rem;
-  margin-top: 0;
-}
-
-@media (max-width: 860px) {
-  .partners-grid.single-partner {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-  .partners-grid.single-partner .partner-profile {
-    border-bottom: 1px solid rgba(240, 240, 240, 0.07);
-    padding-bottom: 2rem;
-  }
+@media (max-width: 700px) {
+  .partner { grid-template-columns: 1fr; }
+  .partner .logo { max-width: 200px; }
+  .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  dialog.viewer img { inset: 64px 8px; width: calc(100% - 16px); }
 }

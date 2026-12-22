@@ -1,98 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>William Owen Design</title>
-  <meta name="description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
+  <meta name="description" content="Media Design, Integration, and Management for Live Events">
 
   <!-- Link preview (Open Graph + Twitter) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://william-owen.com/" />
-  <meta property="og:title" content="William Owen Design" />
-  <meta property="og:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta property="og:image" content="https://william-owen.com/assets/images/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="William Owen Design" />
-  <meta name="twitter:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta name="twitter:image" content="https://william-owen.com/assets/images/og-image.png" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://william-owen.com/">
+  <meta property="og:title" content="William Owen Design">
+  <meta property="og:description" content="Media Design, Integration, and Management for Live Events">
+  <meta property="og:image" content="https://william-owen.com/assets/images/link-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="William Owen Design">
+  <meta name="twitter:description" content="Media Design, Integration, and Management for Live Events">
+  <meta name="twitter:image" content="https://william-owen.com/assets/images/link-preview.png">
 
-  <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/home.css" />
+  <meta name="theme-color" content="#e9e8e4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script>
+    // Apply a saved theme before the page draws, so it doesn't flash the wrong one.
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 <body>
-
-  <nav>
-    <a href="index.html" class="nav-logo glitch" data-text="W.OWEN">W.OWEN</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="partnerships.html">Partnerships</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-status">
-      <span class="rec">REC</span>
-      <span data-clock>00:00:00</span>
-    </div>
+<header class="top">
+  <nav aria-label="Main">
+    <a href="projects.html" data-target><span class="worn-light rough-s">Projects</span></a>
+    <a href="resume.html" data-target><span class="worn-light rough-s">Resume</span></a>
+    <a href="partnerships.html" data-target><span class="worn-light rough-s">Partnerships</span></a>
+    <a href="media.html" data-target><span class="worn-light rough-s">Media</span></a>
+    <a href="contact.html" data-target><span class="worn-light rough-s">Contact</span></a>
+    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme" data-target>
+      <span class="knob"></span>
+      <svg class="sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/></svg>
+      <svg class="moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.2A6 6 0 1 0 13.8 10 5 5 0 0 1 10.5 2.2z"/></svg>
+    </button>
   </nav>
+</header>
 
-  <div class="bg-grid"></div>
+<main>
+<section class="hero">
+  <h1 class="name">William Owen</h1>
+  <p class="sub worn-light rough-s">Media Design, Integration, and Management for Live Events</p>
+  <aside class="board tex" aria-label="Pinned notes"></aside>
+</section>
 
-  <div class="page-wrapper">
-
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-corner tl"></div>
-      <div class="hero-corner tr"></div>
-      <div class="hero-corner bl"></div>
-      <div class="hero-corner br"></div>
-
-      <p class="hero-eyebrow">Media &amp; Video Integration // Live Theatre &amp; Entertainment</p>
-      <h1 class="hero-name glitch" data-text="William Owen">William Owen</h1>
-      <p class="hero-title">
-        <span>Video Designer</span> &amp; Production Manager
-      </p>
-      <a href="projects.html" class="hero-cta">View Projects</a>
-
-      <div class="scroll-indicator">Scroll</div>
-    </section>
-
-    <!-- TICKER -->
-    <div class="ticker">
-      <div class="ticker-inner">
-        <span>Video Design <b>//</b> Projection Mapping <b>//</b> Live Media Integration <b>//</b> Production Management <b>//</b> Real-Time Systems <b>//</b> New York City <b>//</b>&nbsp;</span>
-        <span>Video Design <b>//</b> Projection Mapping <b>//</b> Live Media Integration <b>//</b> Production Management <b>//</b> Real-Time Systems <b>//</b> New York City <b>//</b>&nbsp;</span>
-      </div>
+<!-- About: William's own words; change them only when he sends new ones. -->
+<section class="about" id="about" aria-labelledby="about-h">
+  <h2 id="about-h" class="worn-light rough" style="--ws:420px">About</h2>
+  <figure class="portrait">
+    <div class="ph tex" data-target><img src="assets/home/portrait.jpg" width="720" height="900" loading="lazy" alt="William Owen looking up, lit by projected light"><i class="hot"></i></div>
+    <figcaption>Photo by Ava Iwano</figcaption>
+  </figure>
+  <div class="bio">
+    <p class="lead">No budget too small, no timeline too tight.</p>
+    <p>For the past two years in New York City, I have excitedly pursued the elevation of independent works of theatre, music, and dance with media integration. This has ranged anywhere from full production management to freelance design work. I am particularly excited by projects that prioritize a specific political or cultural lens. As I wrote about in my undergraduate politics thesis, the power the arts hold to encourage civic engagement, critical thinking, and compassion for others is as immense as it is vital.</p>
+    <p>I take a very pragmatic approach to video design and integration. A vision for any given piece is crafted based on what tools are available, what is feasible in a project’s timeline, and how both can be maximized to achieve outsized results. Projections, video, and creative technology are not just tools for the million-dollar productions: they can now be accessible to all. Whilst not every story <em>needs</em> video integration, in the year 2027, there are certainly some stories that can <em>only</em> be told with video integration.</p>
+    <dl class="facts">
+      <dt>Based in</dt><dd>New York City</dd>
+      <dt>Studied</dt><dd>New York University, College of Arts &amp; Science, B.A. Politics, Producing Minor</dd>
+      <dt>Working with</dt><dd>Mother Of, New Light Theater Project</dd>
+      <dt>Previously</dt><dd>Apokaliff, Folger Theatre, Wheelock Family Theatre, Broke People Play Festival</dd>
+    </dl>
+    <div class="more">
+      <a href="resume.html" data-target>Resume</a>
+      <a href="contact.html" data-target>Contact</a>
     </div>
-
-    <!-- HERO VIDEO -->
-    <section class="hero-video-section">
-      <div class="hero-video-wrapper">
-        <!--
-          ═══════════════════════════════════════════════════════════════
-          ADD YOUR HIGHLIGHT REEL VIDEO HERE.
-          Replace the .hero-video-placeholder div with:
-
-            <video src="assets/videos/reel.mp4" autoplay muted loop playsinline></video>
-
-          Or for a static image:
-            <img src="assets/images/reel-poster.jpg" alt="Highlight reel" />
-          ═══════════════════════════════════════════════════════════════
-        -->
-        <video src="assets/videos/home/reel.mp4" autoplay muted loop playsinline></video>
-      </div>
-      <div class="hero-video-label">
-        <span>Highlight Reel</span>
-        <span>William Owen — Media &amp; Video Design</span>
-      </div>
-    </section>
-
   </div>
+</section>
+</main>
 
-  <script src="js/nav.js"></script>
-  <script src="js/fx.js"></script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="duo" color-interpolation-filters="sRGB">
+    <!-- luminance mapped from toner black (#0f0f0f) to accent red (#e1251b) -->
+    <feColorMatrix type="matrix" values=".176 .601 .061 0 .059  .018 .062 .006 0 .059  .010 .034 .003 0 .059  0 0 0 1 0"/>
+  </filter>
+</svg>
+
+<script src="js/glyphs.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/home.js"></script>
+<script src="js/notes-data.js"></script>
+<script src="js/board.js"></script>
 </body>
 </html>

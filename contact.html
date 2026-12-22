@@ -1,82 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact — William Owen</title>
-  <meta name="description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
+  <meta name="description" content="Media Design, Integration, and Management for Live Events">
 
   <!-- Link preview (Open Graph + Twitter) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://william-owen.com/contact.html" />
-  <meta property="og:title" content="William Owen Design" />
-  <meta property="og:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta property="og:image" content="https://william-owen.com/assets/images/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="William Owen Design" />
-  <meta name="twitter:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta name="twitter:image" content="https://william-owen.com/assets/images/og-image.png" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://william-owen.com/contact.html">
+  <meta property="og:title" content="Contact — William Owen">
+  <meta property="og:description" content="Media Design, Integration, and Management for Live Events">
+  <meta property="og:image" content="https://william-owen.com/assets/images/link-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="William Owen Design">
+  <meta name="twitter:description" content="Media Design, Integration, and Management for Live Events">
+  <meta name="twitter:image" content="https://william-owen.com/assets/images/link-preview.png">
 
-  <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/contact.css" />
+  <meta name="theme-color" content="#e9e8e4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <style>
+    /* Contact: the two ways in, set large. */
+    .reach { list-style: none; margin: 6vh var(--gutter) 16vh; padding: 0; display: grid; gap: 3vh; }
+    .reach a { display: inline-block; text-decoration: none; overflow-wrap: anywhere;
+      font-size: clamp(22px, 6.4vw, 88px); line-height: 1; font-weight: 900; font-stretch: 62%; }
+    .reach a span { --ws: 420px; white-space: nowrap; }
+    .reach a:hover { color: var(--red); }
+    /* Envelope and Instagram marks in front, drawn in the text colour at the weight of the type */
+    .reach .ic { width: .8em; height: .8em; margin-right: .22em; vertical-align: -.06em;
+      fill: none; stroke: currentColor; stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round; }
+    .reach .ic .dot { fill: currentColor; }
+  </style>
+  <script>
+    // Apply a saved theme before the page draws, so it doesn't flash the wrong one.
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 <body>
-
-  <nav>
-    <a href="index.html" class="nav-logo glitch" data-text="W.OWEN">W.OWEN</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="partnerships.html">Partnerships</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-status">
-      <span class="rec">REC</span>
-      <span data-clock>00:00:00</span>
-    </div>
+<header class="top">
+  <a class="home" href="index.html" data-target><span class="worn-light rough-s">William Owen</span></a>
+  <nav aria-label="Main">
+    <a href="projects.html" data-target><span class="worn-light rough-s">Projects</span></a>
+    <a href="resume.html" data-target><span class="worn-light rough-s">Resume</span></a>
+    <a href="partnerships.html" data-target><span class="worn-light rough-s">Partnerships</span></a>
+    <a href="media.html" data-target><span class="worn-light rough-s">Media</span></a>
+    <a href="contact.html" aria-current="page" data-target><span class="worn-light rough-s">Contact</span></a>
+    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme" data-target>
+      <span class="knob"></span>
+      <svg class="sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/></svg>
+      <svg class="moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.2A6 6 0 1 0 13.8 10 5 5 0 0 1 10.5 2.2z"/></svg>
+    </button>
   </nav>
+</header>
 
-  <div class="bg-grid"></div>
+<main>
+  <h1 class="title worn-light rough">Contact</h1>
+  <ul class="reach">
+    <li><a href="mailto:williamowendesign@gmail.com" data-target><span class="worn-light rough"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="9" width="40" height="30" rx="3"/><path d="M6 12l18 15 18-15"/></svg>williamowendesign@gmail.com</span></a></li>
+    <li><a href="https://instagram.com/williamowendesign" target="_blank" rel="noopener" data-target><span class="worn-light rough"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="11"/><circle cx="24" cy="24" r="9"/><circle class="dot" cx="35" cy="13" r="1.6"/></svg>@williamowendesign</span></a></li>
+  </ul>
+</main>
 
-  <div class="page-wrapper">
-    <section class="contact-hero">
-      <div class="contact-grid-bg"></div>
-
-      <span class="section-label">// 04 — Get in touch</span>
-
-      <h1>Let's<br><span>Make</span><br>Something Cool.</h1>
-
-      <p class="contact-tagline">
-        Available for video design, media production,<br>
-        and live event collaboration.
-      </p>
-
-      <div class="contact-links">
-
-        <a href="mailto:williamowendesign@gmail.com" class="contact-link-item">
-          <div class="contact-link-left">
-            <span class="contact-link-platform">Email</span>
-            <span class="contact-link-handle">williamowendesign@gmail.com</span>
-          </div>
-          <span class="contact-link-arrow">→</span>
-        </a>
-
-        <a href="https://instagram.com/williamowendesign" target="_blank" rel="noopener" class="contact-link-item">
-          <div class="contact-link-left">
-            <span class="contact-link-platform">Instagram</span>
-            <span class="contact-link-handle">@williamowendesign</span>
-          </div>
-          <span class="contact-link-arrow">→</span>
-        </a>
-
-      </div>
-    </section>
-  </div>
-
-  <script src="js/nav.js"></script>
-  <script src="js/fx.js"></script>
+<script src="js/cursor.js"></script>
 </body>
 </html>

@@ -1,0 +1,141 @@
+/* Shared look: photocopied black and white, red for whatever is selected. */
+@font-face { font-family: "Archivo"; src: url("../fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "Courier Prime"; src: url("../fonts/courier-prime-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Courier Prime"; src: url("../fonts/courier-prime-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  --paper: #e9e8e4;   /* photocopy paper */
+  --ink: #0f0f0f;     /* toner black */
+  --red: #e1251b;     /* accent and selection */
+  --on-red: #0f0f0f;  /* text on red, in both themes */
+  --sheet: #f7f6f2;   /* the script's title page, press clippings */
+  --inside: #141414;  /* the script's inside cover */
+  --toner: url("../assets/texture/toner.webp"); --toner-blend: multiply;
+  --chips: url("../assets/texture/chips.png");
+  --cover-filter: none;
+  --gutter: clamp(18px, 4vw, 56px);
+  color-scheme: light;
+}
+/* Dark theme: black and white swap places; red and the media stay as they are.
+   It follows the browser or system setting unless the visitor picks one with the switch. */
+:root[data-theme="dark"] {
+  --paper: #121212; --ink: #e9e8e4; --sheet: #161616; --inside: #e4e3de;
+  --toner: url("../assets/texture/toner-dark.webp"); --toner-blend: screen;
+  --chips: url("../assets/texture/chips-dark.png");
+  --cover-filter: invert(1);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121212; --ink: #e9e8e4; --sheet: #161616; --inside: #e4e3de;
+    --toner: url("../assets/texture/toner-dark.webp"); --toner-blend: screen;
+    --chips: url("../assets/texture/chips-dark.png");
+    --cover-filter: invert(1);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; min-width: 0; }
+html, body { margin: 0; }
+body {
+  background: var(--paper); color: var(--ink);
+  font: 400 17px/1.5 "Archivo", system-ui, sans-serif; font-stretch: 100%;
+  overflow-x: clip; min-height: 100vh;
+}
+a { color: inherit; }
+img, video { max-width: 100%; height: auto; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+::selection { background: var(--red); color: var(--on-red); }
+
+/* Distress is bound to things, not laid over the screen:
+   - the paper ground carries toner specks and scratches and scrolls with the page;
+   - .tex surfaces (covers, buttons, the shelf) get their own toner and paper-coloured chips;
+   - .worn (big type) and .worn-light (small type) have ink rubbed away with a mask;
+   - .rough and .rough-s give type ragged edges with an SVG filter (added by js/cursor.js).
+   Each element gets its own random patch of texture (--wx, --wy), set by scuff() in js/cursor.js. */
+body { background: var(--paper) var(--toner) 0 0 / 900px; background-blend-mode: var(--toner-blend); }
+.worn {
+  -webkit-mask: url("../assets/texture/wear.png") var(--wx, 0) var(--wy, 0) / var(--ws, 420px);
+  mask: url("../assets/texture/wear.png") var(--wx, 0) var(--wy, 0) / var(--ws, 420px);
+}
+.worn-light {
+  -webkit-mask: url("../assets/texture/wear-light.png") var(--wx, 0) var(--wy, 0) / var(--ws, 300px);
+  mask: url("../assets/texture/wear-light.png") var(--wx, 0) var(--wy, 0) / var(--ws, 300px);
+}
+.rough { filter: url(#rough); }
+.rough-s { filter: url(#rough-s); }
+.tex { position: relative; isolation: isolate; }
+.tex::before, .tex::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.tex::before { background: var(--toner) var(--wx, 0) var(--wy, 0) / 700px; mix-blend-mode: var(--toner-blend); opacity: .7; }
+.tex::after { background: var(--chips) var(--wy, 0) var(--wx, 0) / var(--cs, 640px); opacity: .22; }
+
+/* Navigation */
+header.top {
+  position: relative; z-index: 2;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 24px;
+  padding: 20px var(--gutter);
+}
+header.top .home { font-weight: 900; font-stretch: 62%; font-size: 24px; text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+header.top .home:hover { color: var(--red); }
+header.top nav { display: flex; gap: clamp(16px, 3vw, 34px); flex-wrap: wrap; margin-left: auto; }
+header.top nav a { text-decoration: none; font-size: 16px; font-weight: 600; padding: 10px 0; }
+header.top nav a:hover { color: var(--red); }
+header.top nav a span, header.top .home span { display: inline-block; --ws: 240px; }
+/* The nav's thinner strokes need stronger wear to look as weathered as the name beside it:
+   the heavier wear texture at a smaller scale, and finer, stronger ragged edges. */
+header.top nav a span {
+  -webkit-mask: url("../assets/texture/wear.png") var(--wx, 0) var(--wy, 0) / 220px;
+  mask: url("../assets/texture/wear.png") var(--wx, 0) var(--wy, 0) / 220px;
+  filter: url(#rough-nav);
+}
+header.top nav a[aria-current] { box-shadow: inset 0 -3px 0 var(--red); }
+/* Theme switch, last in the nav: a square track with a sun and a moon; the knob slides
+   under the active one. */
+.theme {
+  position: relative; align-self: center; flex: none; width: 54px; height: 28px; padding: 0; margin: 8px 0;
+  border: 2px solid var(--ink); background: none; color: var(--ink); cursor: pointer;
+}
+.theme .knob { position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; background: var(--ink); transition: translate .2s; }
+.theme[aria-checked="true"] .knob { translate: 26px 0; }
+.theme svg { position: absolute; top: 4px; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.theme .sun { left: 4px; } .theme .moon { right: 4px; }
+.theme[aria-checked="false"] .sun, .theme[aria-checked="true"] .moon { color: var(--paper); }
+.theme[aria-checked="false"] .moon, .theme[aria-checked="true"] .sun { opacity: .55; }
+.theme:hover { border-color: var(--red); }
+.theme:hover .knob { background: var(--red); }
+.theme:hover[aria-checked="false"] .sun, .theme:hover[aria-checked="true"] .moon { color: var(--on-red); }
+@media (max-width: 600px) {
+  header.top { flex-direction: column; gap: 4px; }
+  header.top nav { margin-left: 0; gap: 4px 14px; }
+  header.top nav a { font-size: 15px; }
+}
+main { position: relative; z-index: 1; }
+
+/* Read by screen readers, not shown. */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Page title, in the display cut: Archivo at its heaviest and narrowest. */
+.title {
+  margin: 3vh var(--gutter) 0; font-size: clamp(48px, 8vw, 104px); line-height: .9;
+  font-weight: 900; font-stretch: 62%; text-transform: uppercase; --ws: 420px;
+}
+
+
+/* Registration crosshair that follows the cursor, and the red brackets that mark a target. */
+.xh { position: fixed; inset: 0; z-index: 45; pointer-events: none; opacity: 0; transition: opacity .2s; }
+.xh.on { opacity: 1; }
+.xh .h, .xh .v { position: absolute; background: var(--red); opacity: .45; }
+.xh .h { left: 0; right: 0; height: 1px; }
+.xh .v { top: 0; bottom: 0; width: 1px; }
+.xh .c { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border: 1.5px solid var(--red); border-radius: 50%; }
+.xh .lbl { position: absolute; font: 400 11px/1 "Courier Prime", monospace; color: var(--red); white-space: nowrap; }
+.mark { position: fixed; z-index: 46; pointer-events: none; opacity: 0; transition: opacity .15s, left .18s, top .18s, width .18s, height .18s; }
+.mark.on { opacity: 1; }
+.mark i { position: absolute; width: 12px; height: 12px; border: 0 solid var(--red); }
+.mark i:nth-child(1) { left: 0; top: 0; border-width: 2px 0 0 2px; }
+.mark i:nth-child(2) { right: 0; top: 0; border-width: 2px 2px 0 0; }
+.mark i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 2px 2px; }
+.mark i:nth-child(4) { right: 0; bottom: 0; border-width: 0 2px 2px 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

@@ -1,192 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Resume — William Owen</title>
-  <meta name="description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
+  <meta name="description" content="Media Design, Integration, and Management for Live Events">
 
   <!-- Link preview (Open Graph + Twitter) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://william-owen.com/resume.html" />
-  <meta property="og:title" content="William Owen Design" />
-  <meta property="og:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta property="og:image" content="https://william-owen.com/assets/images/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="William Owen Design" />
-  <meta name="twitter:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta name="twitter:image" content="https://william-owen.com/assets/images/og-image.png" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://william-owen.com/resume.html">
+  <meta property="og:title" content="Resume — William Owen">
+  <meta property="og:description" content="Media Design, Integration, and Management for Live Events">
+  <meta property="og:image" content="https://william-owen.com/assets/images/link-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="William Owen Design">
+  <meta name="twitter:description" content="Media Design, Integration, and Management for Live Events">
+  <meta name="twitter:image" content="https://william-owen.com/assets/images/link-preview.png">
 
-  <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/resume.css" />
+  <meta name="theme-color" content="#e9e8e4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/resume.css">
+  <script>
+    // Apply a saved theme before the page draws, so it doesn't flash the wrong one.
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 <body>
-
-  <nav>
-    <a href="index.html" class="nav-logo glitch" data-text="W.OWEN">W.OWEN</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="partnerships.html">Partnerships</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-status">
-      <span class="rec">REC</span>
-      <span data-clock>00:00:00</span>
-    </div>
+<header class="top">
+  <a class="home" href="index.html" data-target><span class="worn-light rough-s">William Owen</span></a>
+  <nav aria-label="Main">
+    <a href="projects.html" data-target><span class="worn-light rough-s">Projects</span></a>
+    <a href="resume.html" aria-current="page" data-target><span class="worn-light rough-s">Resume</span></a>
+    <a href="partnerships.html" data-target><span class="worn-light rough-s">Partnerships</span></a>
+    <a href="media.html" data-target><span class="worn-light rough-s">Media</span></a>
+    <a href="contact.html" data-target><span class="worn-light rough-s">Contact</span></a>
+    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme" data-target>
+      <span class="knob"></span>
+      <svg class="sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/></svg>
+      <svg class="moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.2A6 6 0 1 0 13.8 10 5 5 0 0 1 10.5 2.2z"/></svg>
+    </button>
   </nav>
+</header>
 
-  <div class="bg-grid"></div>
+<main>
+  <h1 class="title worn-light rough">Resume</h1>
+  <div class="resume">
+    <a class="dl tex" href="assets/William-Owen-Resume.pdf" download data-target style="--cs:300px"><span class="worn-light rough-s">Download PDF</span></a>
 
-  <div class="page-wrapper">
-
-    <header class="resume-header">
-      <span class="section-label">// 02 — Background</span>
-      <h1 class="glitch" data-text="Resume">Resume</h1>
-      <div class="resume-header-sub">
-        <span>New York, NY</span>
-        <span class="highlight">Projection Designer &nbsp;·&nbsp; Producer &nbsp;·&nbsp; Stage Manager</span>
-        <!--
-          ADD A PDF RESUME LINK:
-          Upload your resume PDF to assets/ and update the href below.
-        -->
-        <!-- <a href="assets/william-owen-resume.pdf" class="resume-download" target="_blank" download>↓ Download PDF</a> -->
+    <section class="cv" aria-labelledby="cv-edu">
+      <h2 id="cv-edu" class="worn rough">Education</h2>
+      <div class="entry">
+        <p class="when"><span>May 2025</span><span>New York, NY</span></p>
+        <div class="what">
+          <h3 class="org">New York University, College of Arts &amp; Science</h3>
+          <p class="pos">B.A. in Politics, Minor in Producing, <i>magna cum laude,</i> Global Leadership Program</p>
+          <p>Honors Thesis: Beyond the Fourth Wall: Theatrical Audiences’ Levels of Civic Participation</p>
+          <p>Relevant Coursework: Nonprofit Management, Producing Off-Broadway, Producing Essentials, Arts Marketing, Live Video Performance Art, Electronics for Artists</p>
+        </div>
       </div>
-    </header>
+    </section>
 
-    <div class="resume-grid">
+    <section class="cv" aria-labelledby="cv-work">
+      <h2 id="cv-work" class="worn rough">Work Experience</h2>
+      <div class="entry">
+        <p class="when"><span>September 2025 - April 2026</span><span>New York, NY</span></p>
+        <div class="what">
+          <h3 class="org">NOA</h3>
+          <p class="pos">Barista, Projection Designer</p>
+          <ul>
+            <li>Lead member of staff for opening of flagship location; responsible for high-priority guest relations</li>
+            <li>Provided professional service to a variety of patrons in a fast-changing work environment</li>
+            <li>Designed and installed bespoke digital signage system, including graphic design and content curation</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <p class="when"><span>June 2024 - August 2024</span><span>Boston, MA</span></p>
+        <div class="what">
+          <h3 class="org">Wheelock Family Theatre</h3>
+          <p class="pos">Administrative Intern</p>
+          <ul>
+            <li>Liaised with community partners to promote the theater’s operations, auditions, and events</li>
+            <li>Performed dramaturgical research and resource development for multiple productions</li>
+            <li>Ran scheduling and operations for two weeks of AEA Equity Principal Auditions</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <p class="when"><span>January 2024 - May 2024</span><span>Washington, DC</span></p>
+        <div class="what">
+          <h3 class="org">Folger Shakespeare Library</h3>
+          <p class="pos">Folger Theatre Production Assistant</p>
+          <ul>
+            <li>Conducted administrative tasks, such as drafting artist contracts, spreadsheet tracking, and script analysis</li>
+            <li>Constructed new digital databases in Airtable for ease of casting and calendaring</li>
+            <li>Assisted in venue operations for various artistic disciplines, including set construction and light rigging</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <p class="when"><span>May 2023 - August 2023</span><span>Woburn, MA</span></p>
+        <div class="what">
+          <h3 class="org">Middlesex District Attorney’s Office</h3>
+          <p class="pos">Cold Case Unit Intern</p>
+          <ul>
+            <li>Handled sensitive information in a professional manner to assist in criminal prosecution</li>
+            <li>Performed clerical duties, such as document scanning, data characterization, and interagency liaising</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-      <!-- LEFT COLUMN: Education + Skills -->
-      <div class="resume-col">
+    <section class="cv" aria-labelledby="cv-act">
+      <h2 id="cv-act" class="worn rough">Activities</h2>
+      <div class="entry">
+        <p class="when"><span>May 2025 - Present</span><span>New York, NY | College Park, MD</span></p>
+        <div class="what">
+          <h3 class="org">William Owen Design</h3>
+          <p class="pos">Projection Designer, Producer, Stage Manager</p>
+          <ul>
+            <li>Freelance visual design, video integration, and project management for independent works of theatre, dance, and music</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <p class="when"><span>September 2021 - May 2025</span><span>New York, NY</span></p>
+        <div class="what">
+          <h3 class="org">Broke People Play Festival</h3>
+          <p class="pos">Production Manager, Board Member</p>
+          <ul>
+            <li>Supervised a large team of designers and stage managers across dozens of simultaneous productions</li>
+            <li>Coordinated facilities, set, and design for NYU’s largest new works play festival</li>
+            <li>Programmed five seasons of original plays from hundreds of submissions in collaboration with peers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-        <section class="resume-section">
-          <h2 class="resume-section-title">Education</h2>
-
-          <div class="edu-item">
-            <div class="edu-school">New York University</div>
-            <div class="edu-degree">B.A. Politics &mdash; Minor in Producing &mdash; <em>magna cum laude</em></div>
-            <div class="edu-details">
-              Global Leadership Program &nbsp;·&nbsp; College of Arts &amp; Science &nbsp;·&nbsp; May 2025<br>
-              Honors Thesis: <em>Beyond the Fourth Wall: Theatrical Audiences' Levels of Civic Participation</em><br>
-              Coursework: Nonprofit Management &nbsp;·&nbsp; Producing Off-Broadway &nbsp;·&nbsp; Arts Marketing
-            </div>
-          </div>
-        </section>
-
-        <section class="resume-section">
-          <h2 class="resume-section-title">Skills</h2>
-
-          <div class="skills-grid">
-
-            <div>
-              <div class="skill-group-label">Visual &amp; Media</div>
-              <div class="skill-tags">
-                <span class="skill-tag">Resolume Arena</span>
-                <span class="skill-tag">QLab</span>
-                <span class="skill-tag">TouchDesigner</span>
-                <span class="skill-tag">DaVinci Resolve</span>
-                <span class="skill-tag">Final Cut Pro</span>
-                <span class="skill-tag">OBS</span>
-              </div>
-            </div>
-
-            <div>
-              <div class="skill-group-label">Production &amp; Office</div>
-              <div class="skill-tags">
-                <span class="skill-tag">Airtable</span>
-                <span class="skill-tag">Microsoft Suite</span>
-                <span class="skill-tag">Google Suite</span>
-                <span class="skill-tag">RStudio</span>
-              </div>
-            </div>
-
-            <div>
-              <div class="skill-group-label">Disciplines</div>
-              <div class="skill-tags">
-                <span class="skill-tag">Projection Design</span>
-                <span class="skill-tag">Video Integration</span>
-                <span class="skill-tag">Stage Management</span>
-                <span class="skill-tag">Production Management</span>
-                <span class="skill-tag">Event Production</span>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
-      </div><!-- end left col -->
-
-      <!-- RIGHT COLUMN: Experience -->
-      <div class="resume-col">
-
-        <section class="resume-section">
-          <h2 class="resume-section-title">Experience</h2>
-
-          <div class="timeline">
-
-            <div class="timeline-item">
-              <div class="timeline-date">May 2025 — Present</div>
-              <div class="timeline-role">Projection Designer, Producer, Stage Manager</div>
-              <div class="timeline-org">William Owen Design &nbsp;·&nbsp; New York, NY &amp; College Park, MD</div>
-              <p class="timeline-desc">
-                Freelance visual design, video integration, and project management for independent works of theatre, dance, and music.
-              </p>
-              <p class="terminal-prompt">projection design · video integration · stage management</p>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-date">September 2025 — April 2026</div>
-              <div class="timeline-role">Barista &amp; Projection Designer</div>
-              <div class="timeline-org">NOA &nbsp;·&nbsp; New York, NY</div>
-              <p class="timeline-desc">
-                Lead member of staff for opening of flagship location; responsible for high-priority guest relations. Designed and installed bespoke digital signage system, including graphic design and content curation.
-              </p>
-              <p class="terminal-prompt">projection design · digital signage · graphic design</p>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-date">September 2021 — May 2025</div>
-              <div class="timeline-role">Production Manager, Board Member</div>
-              <div class="timeline-org">Broke People Play Festival &nbsp;·&nbsp; New York, NY</div>
-              <p class="timeline-desc">
-                Supervised a large team of designers and stage managers across dozens of simultaneous productions. Coordinated facilities, set, and design for NYU's largest new works play festival. Programmed five seasons of original plays from hundreds of submissions.
-              </p>
-              <p class="terminal-prompt">production management · programming · team leadership</p>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-date">June 2024 — August 2024</div>
-              <div class="timeline-role">Administrative Intern</div>
-              <div class="timeline-org">Wheelock Family Theatre &nbsp;·&nbsp; Boston, MA</div>
-              <p class="timeline-desc">
-                Liaised with community partners to promote the theater's operations, auditions, and events. Performed dramaturgical research and ran scheduling and operations for two weeks of AEA Equity Principal Auditions.
-              </p>
-              <p class="terminal-prompt">theater administration · dramaturgy · casting operations</p>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-date">January 2024 — May 2024</div>
-              <div class="timeline-role">Folger Theatre Production Assistant</div>
-              <div class="timeline-org">Folger Shakespeare Library &nbsp;·&nbsp; Washington, DC</div>
-              <p class="timeline-desc">
-                Conducted administrative tasks including drafting artist contracts and script analysis. Constructed new digital databases in Airtable for casting and calendaring. Assisted in venue operations across disciplines including set construction and light rigging.
-              </p>
-              <p class="terminal-prompt">production assistance · database design · venue operations</p>
-            </div>
-
-          </div>
-        </section>
-
-      </div><!-- end right col -->
-
-    </div><!-- end resume-grid -->
+    <section class="cv" aria-labelledby="cv-skills">
+      <h2 id="cv-skills" class="worn rough">Relevant Skills &amp; Qualifications</h2>
+      <div class="entry">
+        <p class="when"><span>Technical:</span></p>
+        <div class="what">
+          <p>Microsoft suite, Google suite, Airtable, RStudio, Resolume Arena, OBS, QLab, DaVinci Resolve, Final Cut Pro, Touchdesigner</p>
+        </div>
+      </div>
+      <div class="entry">
+        <p class="when"><span>Certifications:</span></p>
+        <div class="what">
+          <p>Valid MA driver's license</p>
+        </div>
+      </div>
+    </section>
 
   </div>
+</main>
 
-  <script src="js/nav.js"></script>
-  <script src="js/fx.js"></script>
+<script src="js/cursor.js"></script>
 </body>
 </html>

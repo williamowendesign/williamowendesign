@@ -1,0 +1,5 @@
+[
+  { "type": "Theatre", "month": "May", "year": 2027, "icon": "fin", "produced": "Mother Of", "words": [5, 5, 5] },
+  { "type": "Theatre", "month": "April", "year": 2027, "icon": "bolt", "words": [7, 7] },
+  { "type": "Theatre", "month": "March", "year": 2027, "icon": "trees", "words": [7, 2, 4, 2, 3, 3, 2, 3, 5] }
+]

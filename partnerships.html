@@ -1,103 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Partnerships — William Owen</title>
-  <meta name="description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
+  <meta name="description" content="Media Design, Integration, and Management for Live Events">
 
   <!-- Link preview (Open Graph + Twitter) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://william-owen.com/partnerships.html" />
-  <meta property="og:title" content="William Owen Design" />
-  <meta property="og:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta property="og:image" content="https://william-owen.com/assets/images/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="William Owen Design" />
-  <meta name="twitter:description" content="Video designer and production manager. Live theatre, projection mapping, and media integration in New York City." />
-  <meta name="twitter:image" content="https://william-owen.com/assets/images/og-image.png" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://william-owen.com/partnerships.html">
+  <meta property="og:title" content="Partnerships — William Owen">
+  <meta property="og:description" content="Media Design, Integration, and Management for Live Events">
+  <meta property="og:image" content="https://william-owen.com/assets/images/link-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="William Owen Design">
+  <meta name="twitter:description" content="Media Design, Integration, and Management for Live Events">
+  <meta name="twitter:image" content="https://william-owen.com/assets/images/link-preview.png">
 
-  <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/partnerships.css" />
+  <meta name="theme-color" content="#e9e8e4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/partnerships.css">
+  <script>
+    // Apply a saved theme before the page draws, so it doesn't flash the wrong one.
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 <body>
-
-  <nav>
-    <a href="index.html" class="nav-logo glitch" data-text="W.OWEN">W.OWEN</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="partnerships.html">Partnerships</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-status">
-      <span class="rec">REC</span>
-      <span data-clock>00:00:00</span>
-    </div>
+<header class="top">
+  <a class="home" href="index.html" data-target><span class="worn-light rough-s">William Owen</span></a>
+  <nav aria-label="Main">
+    <a href="projects.html" data-target><span class="worn-light rough-s">Projects</span></a>
+    <a href="resume.html" data-target><span class="worn-light rough-s">Resume</span></a>
+    <a href="partnerships.html" aria-current="page" data-target><span class="worn-light rough-s">Partnerships</span></a>
+    <a href="media.html" data-target><span class="worn-light rough-s">Media</span></a>
+    <a href="contact.html" data-target><span class="worn-light rough-s">Contact</span></a>
+    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme" data-target>
+      <span class="knob"></span>
+      <svg class="sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/></svg>
+      <svg class="moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.2A6 6 0 1 0 13.8 10 5 5 0 0 1 10.5 2.2z"/></svg>
+    </button>
   </nav>
+</header>
 
-  <div class="bg-grid"></div>
+<main>
+  <h1 class="title worn-light rough">Partnerships</h1>
+  <div class="partners">
 
-  <div class="page-wrapper">
+    <section class="partner" aria-labelledby="p-motherof">
+      <img class="logo" src="assets/images/partners/mother-of.png" alt="Mother Of Productions logo">
+      <div class="about">
+        <h2 id="p-motherof" class="worn-light rough"><a href="https://www.motherofproductions.com/" target="_blank" rel="noopener" data-target>Mother Of Productions</a></h2>
+        <p class="role">Production Manager</p>
+        <p>Mother Of is an independent theatre and film production company based in New York City, creating transgressive work across stage and screen. Founded by playwright and filmmaker Reese Villella, Mother Of champions stories that center queer and female-driven perspectives through horror, comedy, viscera, and surrealism.</p>
+        <p class="where">Based in New York, NY. Live theatre and digital media. Working together since 2025.</p>
+        <p><a class="site" href="https://www.motherofproductions.com/" target="_blank" rel="noopener" data-target>motherofproductions.com</a></p>
+      </div>
+      <div class="photos">
+          <button class="ph" type="button" data-target aria-label="Mother Of Productions, photo 1 of 6"><img src="assets/images/partners/mother-of-6.jpg" alt="" loading="lazy"></button>
+          <button class="ph" type="button" data-target aria-label="Mother Of Productions, photo 2 of 6"><img src="assets/images/partners/mother-of-7.jpg" alt="" style="--lift:1.8" loading="lazy"></button>
+          <button class="ph" type="button" data-target aria-label="Mother Of Productions, photo 3 of 6"><img src="assets/images/partners/mother-of-2.jpg" alt="" loading="lazy"></button>
+          <button class="ph" type="button" data-target aria-label="Mother Of Productions, photo 4 of 6"><img src="assets/images/partners/mother-of-3.jpg" alt="" loading="lazy"></button>
+          <button class="ph" type="button" data-target aria-label="Mother Of Productions, photo 5 of 6"><img src="assets/images/partners/mother-of-4.jpg" alt="" style="--lift:3.5" loading="lazy"></button>
+          <button class="ph" type="button" data-target aria-label="Mother Of Productions, photo 6 of 6"><img src="assets/images/partners/mother-of-5.jpg" alt="" style="--lift:1.8" loading="lazy"></button>
+      </div>
+      <div class="produced" data-produced="Mother Of" aria-label="Scripts produced by Mother Of Productions"></div>
+    </section>
 
-    <header class="partnerships-header">
-      <span class="section-label">// 03 — Collaborators</span>
-      <h1 class="glitch" data-text="Partnerships">Partnerships</h1>
-    </header>
-
-    <div class="partners-grid single-partner">
-
-      <!-- LEFT: PROFILE -->
-      <div class="partner-col partner-profile" data-index="01">
-
-        <h2 class="partner-name"><a href="https://www.motherofproductions.com/" target="_blank" rel="noopener">Mother Of Productions</a></h2>
-        <p class="partner-tagline">Production Manager</p>
-
-        <div class="partner-divider"></div>
-
-        <p class="partner-description">Mother Of is an independent theatre and film production company based in New York City, creating transgressive work across stage and screen. Founded by playwright and filmmaker Reese Villella, Mother Of champions stories that center queer and female-driven perspectives through horror, comedy, viscera, and surrealism.</p>
-
-        <div class="partner-details">
-          <div class="partner-detail-row">
-            <span class="partner-detail-label">Based</span>
-            <span class="partner-detail-value">New York, NY</span>
-          </div>
-          <div class="partner-detail-row">
-            <span class="partner-detail-label">Focus</span>
-            <span class="partner-detail-value">Live Theatre &nbsp;·&nbsp; Digital Media</span>
-          </div>
-          <div class="partner-detail-row">
-            <span class="partner-detail-label">Since</span>
-            <span class="partner-detail-value">2025</span>
-          </div>
-        </div>
-
-        <div class="partner-image-wrap">
-          <img src="assets/images/partners/mother-of.png" alt="Mother Of Productions" />
-        </div>
-
-      </div><!-- end profile -->
-
-      <!-- RIGHT: PHOTO GALLERY -->
-      <div class="partner-col partner-gallery">
-        <div class="partner-photos partner-photos-gallery">
-          <div class="partner-photo"><img src="assets/images/partners/mother-of-1.jpg" alt="" /></div>
-          <div class="partner-photo"><img src="assets/images/partners/mother-of-2.jpg" alt="" /></div>
-          <div class="partner-photo"><img src="assets/images/partners/mother-of-3.jpg" alt="" /></div>
-          <div class="partner-photo"><img src="assets/images/partners/mother-of-4.jpg" alt="" /></div>
-          <div class="partner-photo"><img src="assets/images/partners/mother-of-5.jpg" alt="" /></div>
-          <div class="partner-photo"><img src="assets/images/partners/mother-of-6.jpg" alt="" /></div>
-        </div>
-      </div><!-- end gallery -->
-
-    </div><!-- end partners-grid -->
 
   </div>
+</main>
 
-  <script src="js/nav.js"></script>
-  <script src="js/fx.js"></script>
+<dialog class="viewer" aria-label="Photo">
+  <img src="" alt="">
+  <button class="prev" type="button" aria-label="Previous photo">‹</button>
+  <button class="next" type="button" aria-label="Next photo">›</button>
+  <button class="close" type="button">Close</button>
+</dialog>
+
+<script src="js/icons.js"></script>
+<script src="js/projects-data.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/scripts.js"></script>
+<script src="js/partnerships.js"></script>
 </body>
 </html>

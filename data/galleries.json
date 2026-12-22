@@ -1,0 +1,811 @@
+{
+ "losers": [
+  {
+   "kind": "video",
+   "src": "assets/projects/losers/img-9974.mp4",
+   "poster": "assets/projects/losers/img-9974.jpg",
+   "thumb": "assets/projects/losers/img-9974-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/losers/img-9977.mp4",
+   "poster": "assets/projects/losers/img-9977.jpg",
+   "thumb": "assets/projects/losers/img-9977-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/losers/losers-thumbnail.jpg",
+   "thumb": "assets/projects/losers/losers-thumbnail-thumb.jpg"
+  }
+ ],
+ "moonstone-orchard": [
+  {
+   "kind": "video",
+   "src": "assets/projects/moonstone-orchard/img-9509.mp4",
+   "poster": "assets/projects/moonstone-orchard/img-9509.jpg",
+   "thumb": "assets/projects/moonstone-orchard/img-9509-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/moonstone-orchard/moonstone-orchard-thumbnail.jpg",
+   "thumb": "assets/projects/moonstone-orchard/moonstone-orchard-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/moonstone-orchard/rgb0997.jpg",
+   "thumb": "assets/projects/moonstone-orchard/rgb0997-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/moonstone-orchard/rgb0770.jpg",
+   "thumb": "assets/projects/moonstone-orchard/rgb0770-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/moonstone-orchard/rgb1016.jpg",
+   "thumb": "assets/projects/moonstone-orchard/rgb1016-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/moonstone-orchard/img-9512.jpg",
+   "thumb": "assets/projects/moonstone-orchard/img-9512-thumb.jpg"
+  }
+ ],
+ "the-search-for-what-i-left": [
+  {
+   "kind": "video",
+   "src": "assets/projects/the-search-for-what-i-left/img-2277.mp4",
+   "poster": "assets/projects/the-search-for-what-i-left/img-2277.jpg",
+   "thumb": "assets/projects/the-search-for-what-i-left/img-2277-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/the-search-for-what-i-left/img-2275.mp4",
+   "poster": "assets/projects/the-search-for-what-i-left/img-2275.jpg",
+   "thumb": "assets/projects/the-search-for-what-i-left/img-2275-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/the-search-for-what-i-left/img-2276.mp4",
+   "poster": "assets/projects/the-search-for-what-i-left/img-2276.jpg",
+   "thumb": "assets/projects/the-search-for-what-i-left/img-2276-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/the-search-for-what-i-left/the-search-for-what-i-left-thumbnail.jpg",
+   "thumb": "assets/projects/the-search-for-what-i-left/the-search-for-what-i-left-thumbnail-thumb.jpg"
+  }
+ ],
+ "swinewomb-2026": [
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/title-sequence.mp4",
+   "poster": "assets/projects/swinewomb-2026/title-sequence.jpg",
+   "thumb": "assets/projects/swinewomb-2026/title-sequence-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/safety-announcement.mp4",
+   "poster": "assets/projects/swinewomb-2026/safety-announcement.jpg",
+   "thumb": "assets/projects/swinewomb-2026/safety-announcement-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/tv-jump-scare.mp4",
+   "poster": "assets/projects/swinewomb-2026/tv-jump-scare.jpg",
+   "thumb": "assets/projects/swinewomb-2026/tv-jump-scare-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/baalrath-2.mp4",
+   "poster": "assets/projects/swinewomb-2026/baalrath-2.jpg",
+   "thumb": "assets/projects/swinewomb-2026/baalrath-2-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/baalrath-1.mp4",
+   "poster": "assets/projects/swinewomb-2026/baalrath-1.jpg",
+   "thumb": "assets/projects/swinewomb-2026/baalrath-1-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/tv-transition.mp4",
+   "poster": "assets/projects/swinewomb-2026/tv-transition.jpg",
+   "thumb": "assets/projects/swinewomb-2026/tv-transition-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/tv-preshow.mp4",
+   "poster": "assets/projects/swinewomb-2026/tv-preshow.jpg",
+   "thumb": "assets/projects/swinewomb-2026/tv-preshow-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2026/summerwomb-titles.mp4",
+   "poster": "assets/projects/swinewomb-2026/summerwomb-titles.jpg",
+   "thumb": "assets/projects/swinewomb-2026/summerwomb-titles-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/swinewomb-2026/swinewomb-2026-thumbnail.jpg",
+   "thumb": "assets/projects/swinewomb-2026/swinewomb-2026-thumbnail-thumb.jpg"
+  }
+ ],
+ "greater-than-or-equal-to-show": [
+  {
+   "kind": "video",
+   "src": "assets/projects/greater-than-or-equal-to-show/img-2217.mp4",
+   "poster": "assets/projects/greater-than-or-equal-to-show/img-2217.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-show/img-2217-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/greater-than-or-equal-to-show/img-2221.mp4",
+   "poster": "assets/projects/greater-than-or-equal-to-show/img-2221.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-show/img-2221-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/greater-than-or-equal-to-show/greater-than-or-equal-to-show-thumbnail.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-show/greater-than-or-equal-to-show-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/greater-than-or-equal-to-show/img-2216.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-show/img-2216-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/greater-than-or-equal-to-show/img-20260816-211823.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-show/img-20260816-211823-thumb.jpg"
+  }
+ ],
+ "greater-than-or-equal-to-fundraiser": [
+  {
+   "kind": "video",
+   "src": "assets/projects/greater-than-or-equal-to-fundraiser/img-2128.mp4",
+   "poster": "assets/projects/greater-than-or-equal-to-fundraiser/img-2128.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-fundraiser/img-2128-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/greater-than-or-equal-to-fundraiser/img-2127.mp4",
+   "poster": "assets/projects/greater-than-or-equal-to-fundraiser/img-2127.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-fundraiser/img-2127-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/greater-than-or-equal-to-fundraiser/img-2126.mp4",
+   "poster": "assets/projects/greater-than-or-equal-to-fundraiser/img-2126.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-fundraiser/img-2126-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/greater-than-or-equal-to-fundraiser/greater-than-or-equal-to-fundraiser-thumbnail.jpg",
+   "thumb": "assets/projects/greater-than-or-equal-to-fundraiser/greater-than-or-equal-to-fundraiser-thumbnail-thumb.jpg"
+  }
+ ],
+ "get-f-cked": [
+  {
+   "kind": "video",
+   "src": "assets/projects/get-f-cked/img-1421.mp4",
+   "poster": "assets/projects/get-f-cked/img-1421.jpg",
+   "thumb": "assets/projects/get-f-cked/img-1421-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/get-f-cked/img-1506.mp4",
+   "poster": "assets/projects/get-f-cked/img-1506.jpg",
+   "thumb": "assets/projects/get-f-cked/img-1506-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/get-f-cked/img-1420.mp4",
+   "poster": "assets/projects/get-f-cked/img-1420.jpg",
+   "thumb": "assets/projects/get-f-cked/img-1420-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/get-f-cked/img-1412.mp4",
+   "poster": "assets/projects/get-f-cked/img-1412.jpg",
+   "thumb": "assets/projects/get-f-cked/img-1412-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/get-f-cked/img-1414.mp4",
+   "poster": "assets/projects/get-f-cked/img-1414.jpg",
+   "thumb": "assets/projects/get-f-cked/img-1414-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/get-f-cked/get-fucked-thumbnail.jpg",
+   "thumb": "assets/projects/get-f-cked/get-fucked-thumbnail-thumb.jpg"
+  }
+ ],
+ "undying-weather": [
+  {
+   "kind": "video",
+   "src": "assets/projects/undying-weather/img-5032.mp4",
+   "poster": "assets/projects/undying-weather/img-5032.jpg",
+   "thumb": "assets/projects/undying-weather/img-5032-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/undying-weather/img-5029.mp4",
+   "poster": "assets/projects/undying-weather/img-5029.jpg",
+   "thumb": "assets/projects/undying-weather/img-5029-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/undying-weather/img-5038.mp4",
+   "poster": "assets/projects/undying-weather/img-5038.jpg",
+   "thumb": "assets/projects/undying-weather/img-5038-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/undying-weather/img-0328.mp4",
+   "poster": "assets/projects/undying-weather/img-0328.jpg",
+   "thumb": "assets/projects/undying-weather/img-0328-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/undying-weather/img-0327.mp4",
+   "poster": "assets/projects/undying-weather/img-0327.jpg",
+   "thumb": "assets/projects/undying-weather/img-0327-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/undying-weather/undying-weather-thumbnail.jpg",
+   "thumb": "assets/projects/undying-weather/undying-weather-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/undying-weather/img-0937.jpg",
+   "thumb": "assets/projects/undying-weather/img-0937-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/undying-weather/img-0942.jpg",
+   "thumb": "assets/projects/undying-weather/img-0942-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/undying-weather/img-0973.jpg",
+   "thumb": "assets/projects/undying-weather/img-0973-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/undying-weather/img-1013.jpg",
+   "thumb": "assets/projects/undying-weather/img-1013-thumb.jpg"
+  }
+ ],
+ "fantasia-ii": [
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-ii/fantasia-video.mp4",
+   "poster": "assets/projects/fantasia-ii/fantasia-video.jpg",
+   "thumb": "assets/projects/fantasia-ii/fantasia-video-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-ii/preshow-clip.mp4",
+   "poster": "assets/projects/fantasia-ii/preshow-clip.jpg",
+   "thumb": "assets/projects/fantasia-ii/preshow-clip-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-ii/romantic-clip.mp4",
+   "poster": "assets/projects/fantasia-ii/romantic-clip.jpg",
+   "thumb": "assets/projects/fantasia-ii/romantic-clip-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-ii/fall-in-love.mp4",
+   "poster": "assets/projects/fantasia-ii/fall-in-love.jpg",
+   "thumb": "assets/projects/fantasia-ii/fall-in-love-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-ii/img-0863.mp4",
+   "poster": "assets/projects/fantasia-ii/img-0863.jpg",
+   "thumb": "assets/projects/fantasia-ii/img-0863-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-ii/img-0836.mp4",
+   "poster": "assets/projects/fantasia-ii/img-0836.jpg",
+   "thumb": "assets/projects/fantasia-ii/img-0836-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-ii/fantasia-thumbnail.jpg",
+   "thumb": "assets/projects/fantasia-ii/fantasia-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-ii/img-0862.jpg",
+   "thumb": "assets/projects/fantasia-ii/img-0862-thumb.jpg"
+  }
+ ],
+ "noa-digital-signage": [
+  {
+   "kind": "video",
+   "src": "assets/projects/noa-digital-signage/noa-video.mp4",
+   "poster": "assets/projects/noa-digital-signage/noa-video.jpg",
+   "thumb": "assets/projects/noa-digital-signage/noa-video-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/noa-digital-signage/img-9993.mp4",
+   "poster": "assets/projects/noa-digital-signage/img-9993.jpg",
+   "thumb": "assets/projects/noa-digital-signage/img-9993-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/noa-digital-signage/img-9997.mp4",
+   "poster": "assets/projects/noa-digital-signage/img-9997.jpg",
+   "thumb": "assets/projects/noa-digital-signage/img-9997-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/noa-digital-signage/img-0345.mp4",
+   "poster": "assets/projects/noa-digital-signage/img-0345.jpg",
+   "thumb": "assets/projects/noa-digital-signage/img-0345-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/noa-digital-signage/noa-digital-signage-thumbnail.jpg",
+   "thumb": "assets/projects/noa-digital-signage/noa-digital-signage-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/noa-digital-signage/img-9981.jpg",
+   "thumb": "assets/projects/noa-digital-signage/img-9981-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/noa-digital-signage/img-0344.jpg",
+   "thumb": "assets/projects/noa-digital-signage/img-0344-thumb.jpg"
+  }
+ ],
+ "the-sexiest-man-alive": [
+  {
+   "kind": "video",
+   "src": "assets/projects/the-sexiest-man-alive/img-0855.mp4",
+   "poster": "assets/projects/the-sexiest-man-alive/img-0855.jpg",
+   "thumb": "assets/projects/the-sexiest-man-alive/img-0855-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/the-sexiest-man-alive/the-sexiest-man-alive-thumbnail.jpg",
+   "thumb": "assets/projects/the-sexiest-man-alive/the-sexiest-man-alive-thumbnail-thumb.jpg"
+  }
+ ],
+ "get-fundraised": [
+  {
+   "kind": "video",
+   "src": "assets/projects/get-fundraised/img-1368.mp4",
+   "poster": "assets/projects/get-fundraised/img-1368.jpg",
+   "thumb": "assets/projects/get-fundraised/img-1368-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/get-fundraised/img-1374.mp4",
+   "poster": "assets/projects/get-fundraised/img-1374.jpg",
+   "thumb": "assets/projects/get-fundraised/img-1374-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/get-fundraised/get-fundraised-thumbnail.jpg",
+   "thumb": "assets/projects/get-fundraised/get-fundraised-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/get-fundraised/img-1373.jpg",
+   "thumb": "assets/projects/get-fundraised/img-1373-thumb.jpg"
+  }
+ ],
+ "swinewomb-2025": [
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2025/swtitlesdraft2-0.mp4",
+   "poster": "assets/projects/swinewomb-2025/swtitlesdraft2-0.jpg",
+   "thumb": "assets/projects/swinewomb-2025/swtitlesdraft2-0-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2025/3-8.mp4",
+   "poster": "assets/projects/swinewomb-2025/3-8.jpg",
+   "thumb": "assets/projects/swinewomb-2025/3-8-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2025/img-9816.mp4",
+   "poster": "assets/projects/swinewomb-2025/img-9816.jpg",
+   "thumb": "assets/projects/swinewomb-2025/img-9816-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2025/img-9817.mp4",
+   "poster": "assets/projects/swinewomb-2025/img-9817.jpg",
+   "thumb": "assets/projects/swinewomb-2025/img-9817-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/swinewomb-2025/img-1249.mp4",
+   "poster": "assets/projects/swinewomb-2025/img-1249.jpg",
+   "thumb": "assets/projects/swinewomb-2025/img-1249-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/swinewomb-2025/swinewomb-thumbnail.jpg",
+   "thumb": "assets/projects/swinewomb-2025/swinewomb-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/swinewomb-2025/img-9699.jpg",
+   "thumb": "assets/projects/swinewomb-2025/img-9699-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/swinewomb-2025/img-1627.jpg",
+   "thumb": "assets/projects/swinewomb-2025/img-1627-thumb.jpg"
+  }
+ ],
+ "halloween-blvd": [
+  {
+   "kind": "video",
+   "src": "assets/projects/halloween-blvd/img-1514.mp4",
+   "poster": "assets/projects/halloween-blvd/img-1514.jpg",
+   "thumb": "assets/projects/halloween-blvd/img-1514-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/halloween-blvd/img-9368.mp4",
+   "poster": "assets/projects/halloween-blvd/img-9368.jpg",
+   "thumb": "assets/projects/halloween-blvd/img-9368-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/halloween-blvd/halloween-blvd-thumbnail.jpg",
+   "thumb": "assets/projects/halloween-blvd/halloween-blvd-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/halloween-blvd/img-9371.jpg",
+   "thumb": "assets/projects/halloween-blvd/img-9371-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/halloween-blvd/img-9373.jpg",
+   "thumb": "assets/projects/halloween-blvd/img-9373-thumb.jpg"
+  }
+ ],
+ "lost-in-the-world": [
+  {
+   "kind": "video",
+   "src": "assets/projects/lost-in-the-world/img-9425.mp4",
+   "poster": "assets/projects/lost-in-the-world/img-9425.jpg",
+   "thumb": "assets/projects/lost-in-the-world/img-9425-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/lost-in-the-world/mcvideoslastone.mp4",
+   "poster": "assets/projects/lost-in-the-world/mcvideoslastone.jpg",
+   "thumb": "assets/projects/lost-in-the-world/mcvideoslastone-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/lost-in-the-world/lost-in-the-world-thumbnail.jpg",
+   "thumb": "assets/projects/lost-in-the-world/lost-in-the-world-thumbnail-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/lost-in-the-world/251023-eps1-taneenmomeni42.jpg",
+   "thumb": "assets/projects/lost-in-the-world/251023-eps1-taneenmomeni42-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/lost-in-the-world/251023-eps1-taneenmomeni48.jpg",
+   "thumb": "assets/projects/lost-in-the-world/251023-eps1-taneenmomeni48-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/lost-in-the-world/img-3706.jpg",
+   "thumb": "assets/projects/lost-in-the-world/img-3706-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/lost-in-the-world/img-9427.jpg",
+   "thumb": "assets/projects/lost-in-the-world/img-9427-thumb.jpg"
+  }
+ ],
+ "absolution-3414": [
+  {
+   "kind": "video",
+   "src": "assets/projects/absolution-3414/titles.mp4",
+   "poster": "assets/projects/absolution-3414/titles.jpg",
+   "thumb": "assets/projects/absolution-3414/titles-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/absolution-3414/take.mp4",
+   "poster": "assets/projects/absolution-3414/take.jpg",
+   "thumb": "assets/projects/absolution-3414/take-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/absolution-3414/x-rays-1.mp4",
+   "poster": "assets/projects/absolution-3414/x-rays-1.jpg",
+   "thumb": "assets/projects/absolution-3414/x-rays-1-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/absolution-3414/succubi.mp4",
+   "poster": "assets/projects/absolution-3414/succubi.jpg",
+   "thumb": "assets/projects/absolution-3414/succubi-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/absolution-3414/silhouettes.mp4",
+   "poster": "assets/projects/absolution-3414/silhouettes.jpg",
+   "thumb": "assets/projects/absolution-3414/silhouettes-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/absolution-3414/curtain-call.mp4",
+   "poster": "assets/projects/absolution-3414/curtain-call.jpg",
+   "thumb": "assets/projects/absolution-3414/curtain-call-thumb.jpg"
+  }
+ ],
+ "coming-home-song": [
+  {
+   "kind": "video",
+   "src": "assets/projects/coming-home-song/preshow-whale.mp4",
+   "poster": "assets/projects/coming-home-song/preshow-whale.jpg",
+   "thumb": "assets/projects/coming-home-song/preshow-whale-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/coming-home-song/thunderstorm.mp4",
+   "poster": "assets/projects/coming-home-song/thunderstorm.jpg",
+   "thumb": "assets/projects/coming-home-song/thunderstorm-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/coming-home-song/evolution-divers.mp4",
+   "poster": "assets/projects/coming-home-song/evolution-divers.jpg",
+   "thumb": "assets/projects/coming-home-song/evolution-divers-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/coming-home-song/evolution-hand.mp4",
+   "poster": "assets/projects/coming-home-song/evolution-hand.jpg",
+   "thumb": "assets/projects/coming-home-song/evolution-hand-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/coming-home-song/evolution-family.mp4",
+   "poster": "assets/projects/coming-home-song/evolution-family.jpg",
+   "thumb": "assets/projects/coming-home-song/evolution-family-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/coming-home-song/evolution-the-end.mp4",
+   "poster": "assets/projects/coming-home-song/evolution-the-end.jpg",
+   "thumb": "assets/projects/coming-home-song/evolution-the-end-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/coming-home-song/preshow-jellyfish.mp4",
+   "poster": "assets/projects/coming-home-song/preshow-jellyfish.jpg",
+   "thumb": "assets/projects/coming-home-song/preshow-jellyfish-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-4.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-4-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-13.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-13-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-18.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-18-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-62.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-62-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-66.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-66-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-120.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-120-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-162.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-162-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/coming-home-song/processed-243.jpg",
+   "thumb": "assets/projects/coming-home-song/processed-243-thumb.jpg"
+  }
+ ],
+ "fantasia-iii": [
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/wall.mp4",
+   "poster": "assets/projects/fantasia-iii/wall.jpg",
+   "thumb": "assets/projects/fantasia-iii/wall-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/teen-spirit.mp4",
+   "poster": "assets/projects/fantasia-iii/teen-spirit.jpg",
+   "thumb": "assets/projects/fantasia-iii/teen-spirit-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/our-party.mp4",
+   "poster": "assets/projects/fantasia-iii/our-party.jpg",
+   "thumb": "assets/projects/fantasia-iii/our-party-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/jane.mp4",
+   "poster": "assets/projects/fantasia-iii/jane.jpg",
+   "thumb": "assets/projects/fantasia-iii/jane-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/eliza-screens.mp4",
+   "poster": "assets/projects/fantasia-iii/eliza-screens.jpg",
+   "thumb": "assets/projects/fantasia-iii/eliza-screens-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/eliza.mp4",
+   "poster": "assets/projects/fantasia-iii/eliza.jpg",
+   "thumb": "assets/projects/fantasia-iii/eliza-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/mark-aspen.mp4",
+   "poster": "assets/projects/fantasia-iii/mark-aspen.jpg",
+   "thumb": "assets/projects/fantasia-iii/mark-aspen-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/fantasia-iii/opening.mp4",
+   "poster": "assets/projects/fantasia-iii/opening.jpg",
+   "thumb": "assets/projects/fantasia-iii/opening-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-iii/img-8059-still.jpg",
+   "thumb": "assets/projects/fantasia-iii/img-8059-still-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-iii/rgb4909.jpg",
+   "thumb": "assets/projects/fantasia-iii/rgb4909-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-iii/rgb5100.jpg",
+   "thumb": "assets/projects/fantasia-iii/rgb5100-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-iii/rgb5208.jpg",
+   "thumb": "assets/projects/fantasia-iii/rgb5208-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-iii/rgb5286.jpg",
+   "thumb": "assets/projects/fantasia-iii/rgb5286-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-iii/rgb4675.jpg",
+   "thumb": "assets/projects/fantasia-iii/rgb4675-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/fantasia-iii/rgb4701.jpg",
+   "thumb": "assets/projects/fantasia-iii/rgb4701-thumb.jpg"
+  }
+ ],
+ "tree-play": [
+  {
+   "kind": "video",
+   "src": "assets/projects/tree-play/particles.mp4",
+   "poster": "assets/projects/tree-play/particles.jpg",
+   "thumb": "assets/projects/tree-play/particles-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/tree-play/dissolve.mp4",
+   "poster": "assets/projects/tree-play/dissolve.jpg",
+   "thumb": "assets/projects/tree-play/dissolve-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/tree-play/outline.mp4",
+   "poster": "assets/projects/tree-play/outline.jpg",
+   "thumb": "assets/projects/tree-play/outline-thumb.jpg"
+  },
+  {
+   "kind": "video",
+   "src": "assets/projects/tree-play/curtain-call.mp4",
+   "poster": "assets/projects/tree-play/curtain-call.jpg",
+   "thumb": "assets/projects/tree-play/curtain-call-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00809.jpg",
+   "thumb": "assets/projects/tree-play/dsc00809-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00808.jpg",
+   "thumb": "assets/projects/tree-play/dsc00808-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00817.jpg",
+   "thumb": "assets/projects/tree-play/dsc00817-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00919.jpg",
+   "thumb": "assets/projects/tree-play/dsc00919-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00922.jpg",
+   "thumb": "assets/projects/tree-play/dsc00922-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00925.jpg",
+   "thumb": "assets/projects/tree-play/dsc00925-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00990.jpg",
+   "thumb": "assets/projects/tree-play/dsc00990-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00997.jpg",
+   "thumb": "assets/projects/tree-play/dsc00997-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc01004.jpg",
+   "thumb": "assets/projects/tree-play/dsc01004-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc01007.jpg",
+   "thumb": "assets/projects/tree-play/dsc01007-thumb.jpg"
+  },
+  {
+   "kind": "image",
+   "src": "assets/projects/tree-play/dsc00806.jpg",
+   "thumb": "assets/projects/tree-play/dsc00806-thumb.jpg"
+  }
+ ]
+}

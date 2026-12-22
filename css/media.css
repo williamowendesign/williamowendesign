@@ -1,0 +1,52 @@
+/* Media: the clippings file, one strip of copied paper per article, filed by year. */
+.file { margin: 5vh var(--gutter) 14vh; max-width: 1060px; }
+.year { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 0 28px; }
+.year + .year { margin-top: 48px; }
+.year h2 { margin: 0; font-size: 88px; line-height: .8; font-weight: 900; font-stretch: 62%;
+  position: sticky; top: 20px; align-self: start; --ws: 380px; }
+.year ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+
+.clip {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 28px; align-items: center;
+  padding: 22px 26px; background: var(--sheet); text-decoration: none;
+  rotate: var(--r, 0deg); transition: translate .15s, rotate .15s;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 14%, transparent);
+}
+.clip::before { opacity: .45; } .clip::after { opacity: .14; }
+.clip > * { position: relative; z-index: 3; }
+.clip:hover, .clip:focus-visible { background: var(--red); color: var(--on-red); translate: 10px 0; rotate: 0deg; }
+.clip:focus-visible { outline-offset: 4px; }
+
+/* Date, rubber-stamped */
+.stamp { justify-self: start; font: 700 13px/1.25 "Courier Prime", monospace; text-transform: uppercase; letter-spacing: .04em;
+  border: 2px solid currentColor; padding: 5px 7px 4px; rotate: var(--sr, -2deg); text-align: center; opacity: .9; }
+.stamp b { display: block; font-size: 22px; line-height: 1; letter-spacing: 0; }
+.what { display: grid; gap: 6px; }
+.outlet { font-size: 15px; font-weight: 700; }
+.headline { font-size: clamp(19px, 2vw, 24px); line-height: 1.15; font-weight: 800; font-stretch: 78%; text-wrap: balance; }
+/* Show sticker: the project's title and cover icon, slapped on the right like the script covers. */
+.tag { justify-self: end; width: 118px; display: grid; justify-items: center; gap: 6px; padding: 10px 8px 9px;
+  background: var(--ink); color: var(--sheet); rotate: var(--kr, 1deg); box-shadow: 0 1px 2px rgba(0,0,0,.25); }
+/* Stipple print on the sticker: paper-coloured dots on the inked sticker, ink dots when the theme flips it light. */
+.tag { position: relative; isolation: isolate; overflow: hidden; }
+.tag::before { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+  background: url("../assets/texture/print-light.png") var(--hx, 0) var(--hy, 0) / 700px; opacity: .55; }
+:root[data-theme="dark"] .tag::before { background-image: url("../assets/texture/print-ink.png"); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tag::before { background-image: url("../assets/texture/print-ink.png"); } }
+.tag svg { width: 40px; height: 40px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.tag b { font: 900 15px/1 "Archivo", sans-serif; font-stretch: 62%; text-transform: uppercase; text-align: center; text-wrap: balance; }
+.tag small { font: 400 11px/1 "Courier Prime", monospace; margin-top: -2px; }
+/* Pieces that interview William get a red page flag on the right edge. */
+.flag { position: absolute; right: -10px; top: var(--fy, 22px); width: 10px; height: 26px; background: var(--red); z-index: 1; }
+.clip:hover .flag, .clip:focus-visible .flag { background: var(--ink); }
+
+@media (max-width: 760px) {
+  .year { grid-template-columns: 1fr; }
+  .year h2 { position: static; font-size: 64px; margin-bottom: 14px; }
+  .clip { grid-template-columns: auto minmax(0, 1fr); padding: 16px; gap: 12px 14px; align-items: start; }
+  .tag { grid-column: 2; justify-self: start; grid-template-columns: auto auto; align-items: center; width: auto; padding: 6px 10px; gap: 8px; }
+  .tag svg { width: 24px; height: 24px; grid-row: span 2; }
+  .tag b { text-align: left; }
+  .stamp { font-size: 11px; } .stamp b { font-size: 18px; }
+  .clip:hover, .clip:focus-visible { translate: 0 0; }
+}
